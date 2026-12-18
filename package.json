@@ -1,0 +1,28 @@
+{
+  "name": "demo",
+  "version": "1.0.0",
+  "description": "this is the demo repository created!",
+  "main": "index.js",
+  "type":"module",
+  "scripts": {
+    "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js",
+    "dev":"nodemon index.js",
+    "start":"node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Maryam-Shahjahan/demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Maryam-Shahjahan/demo/issues"
+  },
+  "homepage": "https://github.com/Maryam-Shahjahan/demo#readme",
+  "devDependencies": {
+    "express": "^5.3.0",
+    "jest": "^30.5.2",
+    "nodemon": "^3.1.14"
+  }
+}
