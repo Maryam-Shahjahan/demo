@@ -1,4 +1,4 @@
 export default{
-    testEnvironmental: "node",
+    testEnvironment: "node",
     transform:{}
 }
